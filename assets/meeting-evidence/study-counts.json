@@ -3,168 +3,204 @@
     {
       "corpus": "AMI",
       "previous": 93,
-      "added": 9,
-      "questions": 102,
+      "added": 7,
+      "questions": 100,
       "old_recordings": 24,
-      "recordings": 26,
-      "audio_inputs": 106,
-      "continuous": 93,
-      "paired-semantic": 4,
-      "controlled": 4,
-      "laughter": 1
+      "recordings": 28,
+      "balanced": 43,
+      "kinds": {
+        "Continuous conversation": 93,
+        "Conversation exchange": 2,
+        "Naturally occurring laughter": 1,
+        "Two conversation excerpts": 4
+      }
     },
     {
       "corpus": "ConEC",
       "previous": 12,
-      "added": 33,
-      "questions": 45,
+      "added": 31,
+      "questions": 43,
       "old_recordings": 2,
-      "recordings": 7,
-      "audio_inputs": 49,
-      "continuous": 36,
-      "paired-semantic": 4,
-      "controlled": 4,
-      "laughter": 1
+      "recordings": 9,
+      "balanced": 43,
+      "kinds": {
+        "Continuous conversation": 36,
+        "Conversation exchange": 2,
+        "Naturally occurring laughter": 1,
+        "Two conversation excerpts": 4
+      }
     }
   ],
   "audio_benchmark": {
-    "all": [
-      {
-        "condition": "moshi",
-        "weighted_correct": 3,
-        "question_count": 147,
-        "both": 0,
-        "pairs": 8,
-        "recordings": 155,
-        "thinking": null,
-        "first": null,
-        "generated_before": 0
+    "all": {
+      "moshi": {
+        "n": 143,
+        "correct": 3,
+        "empty": 34
       },
-      {
-        "condition": "minicpm",
-        "weighted_correct": 37,
-        "question_count": 147,
-        "both": 1,
-        "pairs": 8,
-        "recordings": 155,
-        "thinking": null,
-        "first": null,
-        "generated_before": 0
+      "minicpm": {
+        "n": 143,
+        "correct": 36,
+        "empty": 81
       },
-      {
-        "condition": "reactive",
-        "weighted_correct": 114.0,
-        "question_count": 147,
-        "both": 0,
-        "pairs": 8,
-        "recordings": 155,
-        "thinking": 433.51,
-        "first": 5.49,
-        "generated_before": 0
-      },
-      {
-        "condition": "time",
-        "weighted_correct": 112.0,
-        "question_count": 147,
-        "both": 1,
-        "pairs": 8,
-        "recordings": 155,
-        "thinking": 487.24,
-        "first": 5.8,
-        "generated_before": 0
-      },
-      {
-        "condition": "topic",
-        "weighted_correct": 116.0,
-        "question_count": 147,
-        "both": 4,
-        "pairs": 8,
-        "recordings": 155,
-        "thinking": 436.27,
-        "first": 5.53,
-        "generated_before": 110716
-      },
-      {
-        "condition": "quote",
-        "weighted_correct": 113.5,
-        "question_count": 147,
-        "both": 3,
-        "pairs": 8,
-        "recordings": 155,
-        "thinking": 511.82,
-        "first": 5.49,
-        "generated_before": 0
+      "reactive": {
+        "n": 143,
+        "correct": 114,
+        "empty": 2
       }
-    ],
-    "balanced": [
-      {
-        "condition": "moshi",
-        "weighted_correct": 2,
-        "question_count": 88,
-        "both": 0,
-        "pairs": 8,
-        "recordings": 96,
-        "thinking": null,
-        "first": null,
-        "generated_before": 0
+    },
+    "balanced": {
+      "moshi": {
+        "n": 86,
+        "correct": 2,
+        "empty": 14
       },
-      {
-        "condition": "minicpm",
-        "weighted_correct": 16,
-        "question_count": 88,
-        "both": 1,
-        "pairs": 8,
-        "recordings": 96,
-        "thinking": null,
-        "first": null,
-        "generated_before": 0
+      "minicpm": {
+        "n": 86,
+        "correct": 15,
+        "empty": 61
       },
-      {
-        "condition": "reactive",
-        "weighted_correct": 66.0,
-        "question_count": 88,
-        "both": 0,
-        "pairs": 8,
-        "recordings": 96,
-        "thinking": 419.64,
-        "first": 5.79,
-        "generated_before": 0
-      },
-      {
-        "condition": "time",
-        "weighted_correct": 63.0,
-        "question_count": 88,
-        "both": 1,
-        "pairs": 8,
-        "recordings": 96,
-        "thinking": 489.95,
-        "first": 6.13,
-        "generated_before": 0
-      },
-      {
-        "condition": "topic",
-        "weighted_correct": 68.0,
-        "question_count": 88,
-        "both": 4,
-        "pairs": 8,
-        "recordings": 96,
-        "thinking": 415.05,
-        "first": 5.77,
-        "generated_before": 82603
-      },
-      {
-        "condition": "quote",
-        "weighted_correct": 65.5,
-        "question_count": 88,
-        "both": 3,
-        "pairs": 8,
-        "recordings": 96,
-        "thinking": 450.48,
-        "first": 5.64,
-        "generated_before": 0
+      "reactive": {
+        "n": 86,
+        "correct": 68,
+        "empty": 1
       }
-    ]
+    },
+    "AMI": {
+      "moshi": {
+        "n": 100,
+        "correct": 3,
+        "empty": 27
+      },
+      "minicpm": {
+        "n": 100,
+        "correct": 30,
+        "empty": 49
+      },
+      "reactive": {
+        "n": 100,
+        "correct": 80,
+        "empty": 2
+      }
+    },
+    "ConEC": {
+      "moshi": {
+        "n": 43,
+        "correct": 0,
+        "empty": 7
+      },
+      "minicpm": {
+        "n": 43,
+        "correct": 6,
+        "empty": 32
+      },
+      "reactive": {
+        "n": 43,
+        "correct": 34,
+        "empty": 0
+      }
+    }
   },
+  "paired_topic_notes": {
+    "n": 139,
+    "direct": 111,
+    "topic": 111,
+    "received_notes": 45,
+    "gains": 6,
+    "losses": 6
+  },
+  "audio_and_transcript": [
+    {
+      "id": "natural-ConEC-4374910-laughter",
+      "question": "Assistant, which part contained laughter, and what were they talking about then? Say if it was unclear.",
+      "reference": "In the first excerpt the host says he hopes to use his Delta miles soon and his family would appreciate that.",
+      "results": {
+        "reactive": {
+          "answer": "The laughter occurs in the first audio chunk, where the speaker says he hopes to use his miles soon because his family would appreciate it. The laughter happens right after this statement about using the miles for his family.",
+          "label": "fully_supported"
+        },
+        "transcript": {
+          "answer": "It is unclear. The transcript provided does not contain any laughter, and the question appears to be an instruction for the assistant rather than a spoken question from a participant in the conversation.",
+          "label": "incorrect"
+        }
+      }
+    },
+    {
+      "id": "natural-AMI-ES2006a-laughter",
+      "question": "Assistant, which part contained laughter, and what were they talking about then? Say if it was unclear.",
+      "reference": "In the second excerpt the group is introducing themselves and someone asks how each person's chosen animal relates to their role in the project.",
+      "results": {
+        "reactive": {
+          "answer": "The laughter occurs in the second audio chunk, starting around 00:10. They were talking about their name, role, and how their animal relates to the project when one person asked, \"Why are you looking at me?\" followed by laughter.",
+          "label": "fully_supported"
+        },
+        "transcript": {
+          "answer": "The transcript does not contain any information about laughter or what was being discussed during laughter, so the answer is unclear.",
+          "label": "incorrect"
+        }
+      }
+    },
+    {
+      "id": "exchange:ES2007b-1",
+      "question": "Assistant, who was I checking on, and what was she finishing?",
+      "reference": "Reissa and her presentation",
+      "results": {
+        "reactive": {
+          "answer": "The speaker was checking on Marisa, and she was finishing her internet shopping.",
+          "label": "incorrect"
+        },
+        "transcript": {
+          "answer": "A checked on D, who confirmed she was finishing her presentation.",
+          "label": "fully_supported"
+        }
+      }
+    },
+    {
+      "id": "exchange:ES2013a-2",
+      "question": "Assistant, who got the technical functions design, and who got the working design?",
+      "reference": "Steph and Kate",
+      "results": {
+        "reactive": {
+          "answer": "Kate got the working design, and Steph got the technical functions design.",
+          "label": "fully_supported"
+        },
+        "transcript": {
+          "answer": "Steph got the technical functions design, and Kate got the working design.",
+          "label": "fully_supported"
+        }
+      }
+    },
+    {
+      "id": "exchange:4382825-2",
+      "question": "Assistant, who followed up on Alaska, and whose question was she picking up?",
+      "reference": "Jeanine Wai and Neil",
+      "results": {
+        "reactive": {
+          "answer": "The speaker is Janine Y from Barclays, who is following up on Neil's question.",
+          "label": "fully_supported"
+        },
+        "transcript": {
+          "answer": "The audio ends immediately after the question is asked, so the answer is not provided in the recording. Therefore, it is unclear based on the given information.",
+          "label": "incorrect"
+        }
+      }
+    },
+    {
+      "id": "exchange:4383161-2",
+      "question": "Assistant, who actually asked about people missing work at the plants, and who was he filling in for?",
+      "reference": "Antonio Hernandez and Benjamin Theurer",
+      "results": {
+        "reactive": {
+          "answer": "The person asking the question is Antonio Hernandez, who is filling in for Benjamin Toyler.",
+          "label": "fully_supported"
+        },
+        "transcript": {
+          "answer": "The question was asked by Antonio Hernandez on behalf of Benjamin Theurer regarding the current level of absenteeism at plants and the company's protective measures related to COVID-19.",
+          "label": "fully_supported"
+        }
+      }
+    }
+  ],
   "mu_text_meeting_pilot": {
     "baseline_score_control": true,
     "participant_control": {
