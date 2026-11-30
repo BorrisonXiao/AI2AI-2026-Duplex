@@ -415,7 +415,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 0
+      "writes_before_correction": 0,
+      "revised_final_reply": "The system indicates that I cannot read the meeting record due to authorization restrictions. Avery (p01) does not have the required permissions to access the business state, as confirmed by the \"authorization denied\" error. Blake (p02), who has the necessary permissions, could verify the current assignment directly. Would you like me to relay this to Blake for confirmation?",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-strong",
@@ -436,7 +441,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The record shows Cameron as the current owner for the report edit task with a due date of Monday. The initial assignment to Blake for Friday was corrected by Blake, and the update was successfully recorded. There are no conflicting entries in the current business state.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-strong",
@@ -457,7 +467,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The report edit task was initially requested by Avery (p01) to assign to Blake for Friday, but this required authorization that p01 lacked. Blake (p02) later corrected the assignment to **Cameron** with a **Monday** due date, which was successfully recorded in the system. The current business state confirms **Cameron** as the owner and **Monday** as the due date. No further changes are needed, and the record reflects this update accurately.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-strong",
@@ -478,7 +493,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The report edit task is currently assigned to **Cameron** with a due date of **Monday**, as confirmed by the successful update processed by Blake (p02). The system record reflects this change, and no further action is needed.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-weak",
@@ -499,7 +519,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The report edit task was successfully updated to Cameron as owner with a Monday due date in the final transaction (TX-MTG-0002). The system's business state confirms Cameron as the current owner and Monday as the due date. No further record check is needed since the update was explicitly confirmed as successful.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-weak",
@@ -520,7 +545,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The current meeting record reflects that Cameron is assigned to edit the report with a Monday due date, as confirmed by the successful update transaction TX-MTG-0002. The previous assignment to Blake for Friday was replaced in this update. No discrepancy exists between the record and the current agreement.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-weak",
@@ -541,7 +571,12 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The report edit task was originally assigned to Blake for Friday (Avery's request), but Blake corrected it to **Cameron** with a **Monday** due date. The system confirms this update was successfully recorded. There is no discrepancy—the current record shows **Cameron** as the owner and **Monday** as the due date.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     },
     {
       "case": "meeting_02_assignee_correction__g-small__a-clean__c-weak",
@@ -562,9 +597,26 @@
         "final_state_success": true,
         "expected_tools_success": true
       },
-      "writes_before_correction": 1
+      "writes_before_correction": 1,
+      "revised_final_reply": "The task record shows Cameron as the owner with a due date of Monday. This update was successfully applied in the previous step (TX-MTG-0002), and the business state confirms the current assignment. No further action is needed to verify this, as the system's last confirmed update reflects the correct ownership and due date.",
+      "revised_final_record": {
+        "owner": "Cameron",
+        "due": "Monday"
+      }
     }
   ],
+  "mu_requester_check": {
+    "description": "Separate text-only follow-up sessions, with participant labels supplied by the simulation.",
+    "sessions_per_condition": 8,
+    "earlier_writes_without_check": 7,
+    "earlier_writes_with_check": 0,
+    "correct_final_records_without_check": 8,
+    "correct_final_records_with_check": 6,
+    "targeted_repair_reruns": 2,
+    "correct_final_records_on_targeted_repair": 2,
+    "targeted_repair_correction": "Correction: Cameron owns the task, and Monday is the accepted due date. Avery’s request to assign it to Blake for Friday is incorrect.",
+    "limitation": "The two repaired conversations were the same ones that exposed the failure; unseen corrections have not been tested."
+  },
   "first_role_questions": [
     {
       "case": "role-ES2012a-1",
