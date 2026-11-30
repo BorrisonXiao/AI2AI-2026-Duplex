@@ -34,6 +34,15 @@ document.querySelector('#start').addEventListener('click', () => {
   toolbar.hidden = false;
   showStage(0);
 });
+document.querySelector('.agenda')?.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!presenting || !link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const target = stages.findIndex(stage => '#' + stage.id === link.hash);
+  if (target >= 0) {
+    event.preventDefault();
+    showStage(target);
+  }
+});
 document.querySelector('#prev').onclick = () => showStage(Math.max(0, current - 1));
 document.querySelector('#next').onclick = () => showStage(Math.min(stages.length - 1, current + 1));
 document.querySelector('#exit').onclick = exitPresentation;
