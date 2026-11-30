@@ -83,3 +83,61 @@ document.querySelectorAll('.seek').forEach(button => {
     }
   });
 });
+
+const textBrowser = document.querySelector('#text-browser');
+if (textBrowser) {
+  const output = document.querySelector('#text-output');
+  const questions = document.querySelector('#text-question');
+  const runs = document.querySelector('#text-run');
+  let loading = false;
+  let bank;
+
+  function element(tag, value) {
+    const el = document.createElement(tag);
+    el.textContent = value;
+    return el;
+  }
+
+  function showTextAnswers() {
+    const item = bank.cases[questions.selectedIndex];
+    const run = bank.runs[runs.selectedIndex];
+    output.replaceChildren(element('h4', item.question), element('p', 'Reference answer · ' + item.reference));
+    for (const [condition, label] of Object.entries(bank.conditions)) {
+      const answer = item.answers.find(a => a.model === run.model && a.seed === run.seed && a.condition === condition);
+      const panel = document.createElement('article');
+      const status = answer.fully_supported ? 'Fully supported' : 'Not fully supported';
+      const tokens = answer.thinking_tokens === null ? '' : ' · ' + answer.thinking_tokens.toLocaleString() + ' request-time thinking tokens';
+      const score = element('p', status + ' · ' + answer.score_source + tokens);
+      score.className = 'caption';
+      panel.append(element('h4', label), element('p', answer.answer || '(Empty answer)'), score);
+      if (answer.missing_information) panel.append(element('p', 'Model’s missing-information field · ' + answer.missing_information));
+      output.append(panel);
+    }
+  }
+
+  textBrowser.addEventListener('toggle', async () => {
+    if (!textBrowser.open || bank || loading) return;
+    loading = true;
+    output.textContent = 'Loading the text answers…';
+    try {
+      const response = await fetch('assets/meeting-evidence/text-answers.json');
+      if (!response.ok) throw new Error('Answers unavailable');
+      bank = await response.json();
+      for (const item of bank.cases) questions.add(new Option(item.corpus + ' · ' + item.recording + ' · ' + item.question, item.id));
+      for (const run of bank.runs) {
+        const label = run.model === 'instruct' ? 'Instruct' : (run.seed === 23 ? 'Thinking · run 1' : 'Thinking · run 2');
+        runs.add(new Option(label, run.model + '-' + run.seed));
+      }
+      questions.value = 'first:authored-W2-1';
+      questions.addEventListener('change', showTextAnswers);
+      runs.addEventListener('change', showTextAnswers);
+      textBrowser.querySelector('.answer-picker').hidden = false;
+      showTextAnswers();
+    } catch {
+      bank = null;
+      output.textContent = 'The answer list could not load. Use the JSON download below or open this panel again.';
+    } finally {
+      loading = false;
+    }
+  });
+}

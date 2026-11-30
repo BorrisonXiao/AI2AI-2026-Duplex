@@ -107,7 +107,166 @@
     "topic": 111,
     "received_notes": 45,
     "gains": 6,
-    "losses": 6
+    "losses": 6,
+    "reused": 94,
+    "without_note_run": [
+      "exchange:ES2007b-1",
+      "exchange:ES2013a-2",
+      "exchange:4382825-2",
+      "exchange:4383161-2"
+    ],
+    "earlier_generated_tokens": 86686,
+    "thinking": [
+      440.66187050359713,
+      446.38129496402877
+    ],
+    "timed": 137,
+    "first_text_seconds": [
+      5.646162942121567,
+      5.7207320325270326
+    ],
+    "examples": {
+      "expansion:EN-times": {
+        "question": "Assistant, how do I get the segment start and end times again?",
+        "reference": "B suggested reading the start-time and end-time attributes from the NOM element, using what B thought was called the get-attribute method; the method name was tentative.",
+        "direct": "The speaker states that he will delete his current work and copy from the other person's version, which contains the correct implementation for accessing the segment start and end times.",
+        "notes": "To get the segment start and end times, you can call the `getAttribute` method with the arguments \"start time\" and \"end time\", which will return a double value."
+      },
+      "pilot:P-EN-segmentation": {
+        "question": "Assistant, how far had we got with topic segmentation?",
+        "reference": "B said LCseg and TextTiling topic segmentation was basically done but still needed tuning.",
+        "direct": "The speaker states that the topic segmentation work is \"basically done\" but still needs to be \"tuned,\" and the conversation shifts to discussing responsibilities for other tasks rather than finalizing the segmentation details.",
+        "notes": "The speaker states they have only six days left to complete the topic segmentation."
+      }
+    }
+  },
+  "text_only_105": {
+    "questions": 105,
+    "outputs": 1260,
+    "scores": [
+      {
+        "model": "instruct",
+        "seed": 23,
+        "condition": "reactive",
+        "n": 105,
+        "correct": 90,
+        "thinking": null
+      },
+      {
+        "model": "instruct",
+        "seed": 23,
+        "condition": "current_notes",
+        "n": 105,
+        "correct": 93,
+        "thinking": null
+      },
+      {
+        "model": "instruct",
+        "seed": 23,
+        "condition": "quotes_current",
+        "n": 105,
+        "correct": 94,
+        "thinking": null
+      },
+      {
+        "model": "instruct",
+        "seed": 23,
+        "condition": "quotes_history",
+        "n": 105,
+        "correct": 94,
+        "thinking": null
+      },
+      {
+        "model": "thinking",
+        "seed": 23,
+        "condition": "reactive",
+        "n": 105,
+        "correct": 95,
+        "thinking": 1641.057142857143
+      },
+      {
+        "model": "thinking",
+        "seed": 23,
+        "condition": "current_notes",
+        "n": 105,
+        "correct": 97,
+        "thinking": 1508.3904761904762
+      },
+      {
+        "model": "thinking",
+        "seed": 23,
+        "condition": "quotes_current",
+        "n": 105,
+        "correct": 97,
+        "thinking": 1613.4666666666667
+      },
+      {
+        "model": "thinking",
+        "seed": 23,
+        "condition": "quotes_history",
+        "n": 105,
+        "correct": 94,
+        "thinking": 1459.304761904762
+      },
+      {
+        "model": "thinking",
+        "seed": 47,
+        "condition": "reactive",
+        "n": 105,
+        "correct": 94,
+        "thinking": 1592.047619047619
+      },
+      {
+        "model": "thinking",
+        "seed": 47,
+        "condition": "current_notes",
+        "n": 105,
+        "correct": 93,
+        "thinking": 1508.990476190476
+      },
+      {
+        "model": "thinking",
+        "seed": 47,
+        "condition": "quotes_current",
+        "n": 105,
+        "correct": 94,
+        "thinking": 1593.0190476190476
+      },
+      {
+        "model": "thinking",
+        "seed": 47,
+        "condition": "quotes_history",
+        "n": 105,
+        "correct": 96,
+        "thinking": 1432.5904761904762
+      }
+    ],
+    "score_sources": {
+      "source_reviewed_exact_response": 154,
+      "manual_full_source_review": 325,
+      "automatic_provisional": 779,
+      "deterministic_empty_answer": 2
+    },
+    "paired_thinking": {
+      "pairs": 210,
+      "missing_pairs": 0,
+      "mean_change": -107.86190476190477,
+      "median_change": 15.0,
+      "meeting_95_percent_interval": [
+        -428.9469668260261,
+        126.57492158566994
+      ]
+    },
+    "paired_time": {
+      "pairs": 207,
+      "missing_pairs": 3,
+      "mean_change": 0.6146696374784949,
+      "median_change": 0.9772601490258239,
+      "meeting_95_percent_interval": [
+        -1.8247656682913385,
+        2.581963097933314
+      ]
+    }
   },
   "audio_and_transcript": [
     {
