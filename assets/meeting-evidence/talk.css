@@ -65,3 +65,23 @@
 #text-output article {border-top:1px solid var(--border);padding:.75rem 0}
 #text-output p {overflow-wrap:anywhere;white-space:pre-line;margin:.35rem 0}
 @media (max-width:650px) {.answer-picker {grid-template-columns:minmax(0,1fr)}}
+
+.stage ul.recap {padding:.8rem 1.4rem .8rem 2.4rem}
+.stage ul.recap li {margin:.35rem 0}
+.note-figures {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.35rem;align-items:start}
+.stage .note-chart {min-width:0;margin:1rem 0;padding:.9rem 0;border-top:2px solid var(--accent)}
+.note-chart figcaption strong,.note-chart figcaption span {display:block}
+.note-chart figcaption strong {color:var(--text);font-size:1rem}
+.note-chart figcaption span {color:var(--muted);font-size:.87rem}
+.note-chart img {width:100%;height:auto;max-width:40rem;display:block;margin:.5rem auto 0;color-scheme:light dark}
+.chart-viewport {overflow-x:auto}
+#writing .note-chart {max-width:38rem}
+.note-legend {display:flex;flex-wrap:wrap;gap:.4rem 1.35rem;font-size:.9rem;font-weight:600}
+.note-legend span {display:inline-flex;gap:.5rem;align-items:center}
+.note-legend i {width:.65rem;height:.65rem;display:inline-block}
+.note-legend .editable {background:#147566;border-radius:50%}
+.note-legend .speaker-role {background:#9c521d;transform:rotate(45deg)}
+.note-legend.bars i {height:.45rem;width:.95rem;border-radius:0;transform:none}
+@media (prefers-color-scheme:dark){.note-legend .editable{background:#8bdcc6}.note-legend .speaker-role{background:#ffc392}}
+@media(max-width:790px){.note-figures{grid-template-columns:1fr;gap:0}.note-chart img{max-width:31rem}}
+@media(max-width:420px){.note-chart img{min-width:21rem}}

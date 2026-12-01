@@ -31,6 +31,1008 @@
       }
     }
   ],
+  "reviewed_note_comparison": {
+    "full_set": 143,
+    "balanced_set": 86,
+    "recordings": 37,
+    "conditions": [
+      {
+        "model": "instruct",
+        "identity": "text",
+        "method": "direct",
+        "all": {
+          "n": 143,
+          "fully_supported": 126,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 72,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 0.5946,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 87,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 39,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 143
+      },
+      {
+        "model": "instruct",
+        "identity": "text",
+        "method": "original",
+        "all": {
+          "n": 143,
+          "fully_supported": 126,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 73,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 0.8195,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 86,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 40,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 143,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 4,
+          "losses": 4,
+          "accuracy_change": 0,
+          "recording_interval": [
+            -0.0382,
+            0.042
+          ],
+          "thinking_change": null,
+          "first_change": 0.2249,
+          "timed": 143,
+          "thinking_interval": null,
+          "first_text_interval": [
+            0.1737,
+            0.2799
+          ]
+        }
+      },
+      {
+        "model": "instruct",
+        "identity": "text",
+        "method": "roles",
+        "all": {
+          "n": 143,
+          "fully_supported": 127,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 74,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 0.8009,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 87,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 40,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 143,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 4,
+          "losses": 3,
+          "accuracy_change": 0.007,
+          "recording_interval": [
+            -0.0265,
+            0.0443
+          ],
+          "thinking_change": null,
+          "first_change": 0.2063,
+          "timed": 143,
+          "thinking_interval": null,
+          "first_text_interval": [
+            0.1639,
+            0.2523
+          ]
+        }
+      },
+      {
+        "model": "thinking",
+        "identity": "text",
+        "method": "direct",
+        "all": {
+          "n": 143,
+          "fully_supported": 132,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 79,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 1053.5105,
+        "first": 8.2219,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 91,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 41,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 143
+      },
+      {
+        "model": "thinking",
+        "identity": "text",
+        "method": "original",
+        "all": {
+          "n": 143,
+          "fully_supported": 132,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 79,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 1001.6993,
+        "first": 8.0605,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 92,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 40,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 143,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 4,
+          "losses": 4,
+          "accuracy_change": 0,
+          "recording_interval": [
+            -0.0365,
+            0.0342
+          ],
+          "thinking_change": -51.8112,
+          "first_change": -0.1614,
+          "timed": 143,
+          "thinking_interval": [
+            -262.1682,
+            102.3155
+          ],
+          "first_text_interval": [
+            -1.8539,
+            1.0398
+          ]
+        }
+      },
+      {
+        "model": "thinking",
+        "identity": "text",
+        "method": "roles",
+        "all": {
+          "n": 143,
+          "fully_supported": 131,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 77,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 965.8322,
+        "first": 7.7945,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 91,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 40,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 143,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 3,
+          "losses": 4,
+          "accuracy_change": -0.007,
+          "recording_interval": [
+            -0.0397,
+            0.0233
+          ],
+          "thinking_change": -87.6783,
+          "first_change": -0.4274,
+          "timed": 143,
+          "thinking_interval": [
+            -284.0566,
+            68.7364
+          ],
+          "first_text_interval": [
+            -2.0883,
+            0.8468
+          ]
+        }
+      },
+      {
+        "model": "qwen-thinking",
+        "identity": "audio",
+        "method": "direct",
+        "all": {
+          "n": 143,
+          "fully_supported": 107,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 66,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 1149.3986,
+        "first": 5.3382,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 69,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 38,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 137
+      },
+      {
+        "model": "qwen-thinking",
+        "identity": "audio",
+        "method": "original",
+        "all": {
+          "n": 143,
+          "fully_supported": 108,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 65,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 2266.2867,
+        "first": 10.3467,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 74,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 34,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 132,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 11,
+          "losses": 10,
+          "accuracy_change": 0.007,
+          "recording_interval": [
+            -0.0738,
+            0.0751
+          ],
+          "thinking_change": 1116.8881,
+          "first_change": 3.8584,
+          "timed": 128,
+          "thinking_interval": [
+            361.9072,
+            2027.3592
+          ],
+          "first_text_interval": [
+            2.8247,
+            5.0587
+          ]
+        }
+      },
+      {
+        "model": "qwen-thinking",
+        "identity": "audio",
+        "method": "roles",
+        "all": {
+          "n": 143,
+          "fully_supported": 107,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 64,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 1755.014,
+        "first": 8.6845,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 74,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 33,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 135,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 13,
+          "losses": 13,
+          "accuracy_change": 0,
+          "recording_interval": [
+            -0.0592,
+            0.0541
+          ],
+          "thinking_change": 605.6154,
+          "first_change": 3.2917,
+          "timed": 131,
+          "thinking_interval": [
+            -110.6692,
+            1373.0966
+          ],
+          "first_text_interval": [
+            2.3899,
+            4.2459
+          ]
+        }
+      },
+      {
+        "model": "qwen-thinking",
+        "identity": "labelled",
+        "method": "direct",
+        "all": {
+          "n": 143,
+          "fully_supported": 109,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 66,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 1199.0769,
+        "first": 5.8183,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 72,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 37,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 137
+      },
+      {
+        "model": "qwen-thinking",
+        "identity": "labelled",
+        "method": "original",
+        "all": {
+          "n": 143,
+          "fully_supported": 112,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 70,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 1854.0979,
+        "first": 9.3499,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 71,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 41,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 135,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 11,
+          "losses": 8,
+          "accuracy_change": 0.021,
+          "recording_interval": [
+            -0.0551,
+            0.0986
+          ],
+          "thinking_change": 655.021,
+          "first_change": 3.7363,
+          "timed": 132,
+          "thinking_interval": [
+            37.2721,
+            1263.1781
+          ],
+          "first_text_interval": [
+            2.8743,
+            4.477
+          ]
+        }
+      },
+      {
+        "model": "qwen-thinking",
+        "identity": "labelled",
+        "method": "roles",
+        "all": {
+          "n": 143,
+          "fully_supported": 106,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 64,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": 2054.972,
+        "first": 8.5527,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 72,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 34,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 132,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 10,
+          "losses": 13,
+          "accuracy_change": -0.021,
+          "recording_interval": [
+            -0.0949,
+            0.058
+          ],
+          "thinking_change": 855.8951,
+          "first_change": 2.7528,
+          "timed": 127,
+          "thinking_interval": [
+            -130.3681,
+            1707.3861
+          ],
+          "first_text_interval": [
+            1.7837,
+            3.545
+          ]
+        }
+      },
+      {
+        "model": "minicpm",
+        "identity": "audio",
+        "method": "direct",
+        "all": {
+          "n": 143,
+          "fully_supported": 46,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 18,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 0.9796,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 36,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 10,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 113
+      },
+      {
+        "model": "minicpm",
+        "identity": "audio",
+        "method": "original",
+        "all": {
+          "n": 143,
+          "fully_supported": 41,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 14,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 1.2312,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 32,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 9,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 124,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 3,
+          "losses": 8,
+          "accuracy_change": -0.035,
+          "recording_interval": [
+            -0.0901,
+            0.0074
+          ],
+          "thinking_change": null,
+          "first_change": 0.1136,
+          "timed": 105,
+          "thinking_interval": null,
+          "first_text_interval": [
+            0.0731,
+            0.1552
+          ]
+        }
+      },
+      {
+        "model": "minicpm",
+        "identity": "audio",
+        "method": "roles",
+        "all": {
+          "n": 143,
+          "fully_supported": 44,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 15,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 1.2343,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 34,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 10,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 121,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 3,
+          "losses": 5,
+          "accuracy_change": -0.014,
+          "recording_interval": [
+            -0.0625,
+            0.0227
+          ],
+          "thinking_change": null,
+          "first_change": 0.0894,
+          "timed": 101,
+          "thinking_interval": null,
+          "first_text_interval": [
+            0.0419,
+            0.1389
+          ]
+        }
+      },
+      {
+        "model": "minicpm",
+        "identity": "labelled",
+        "method": "direct",
+        "all": {
+          "n": 143,
+          "fully_supported": 45,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 17,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 1.0916,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 35,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 10,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 123
+      },
+      {
+        "model": "minicpm",
+        "identity": "labelled",
+        "method": "original",
+        "all": {
+          "n": 143,
+          "fully_supported": 40,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 17,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 1.3005,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 30,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 10,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 127,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 1,
+          "losses": 6,
+          "accuracy_change": -0.035,
+          "recording_interval": [
+            -0.0734,
+            0.0
+          ],
+          "thinking_change": null,
+          "first_change": 0.139,
+          "timed": 116,
+          "thinking_interval": null,
+          "first_text_interval": [
+            0.105,
+            0.1734
+          ]
+        }
+      },
+      {
+        "model": "minicpm",
+        "identity": "labelled",
+        "method": "roles",
+        "all": {
+          "n": 143,
+          "fully_supported": 43,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "balanced": {
+          "n": 86,
+          "fully_supported": 16,
+          "unscored": 0,
+          "needs_review": 0
+        },
+        "thinking": null,
+        "first": 1.1958,
+        "per_corpus": {
+          "AMI": {
+            "n": 100,
+            "fully_supported": 35,
+            "unscored": 0,
+            "needs_review": 0
+          },
+          "ConEC": {
+            "n": 43,
+            "fully_supported": 8,
+            "unscored": 0,
+            "needs_review": 0
+          }
+        },
+        "timed_outputs": 131,
+        "paired_vs_reactive": {
+          "resolved": 143,
+          "gains": 1,
+          "losses": 3,
+          "accuracy_change": -0.014,
+          "recording_interval": [
+            -0.042,
+            0.0143
+          ],
+          "thinking_change": null,
+          "first_change": 0.0208,
+          "timed": 119,
+          "thinking_interval": null,
+          "first_text_interval": [
+            0.0128,
+            0.0305
+          ]
+        }
+      }
+    ],
+    "writers": {
+      "instruct/text/original": {
+        "updates": 1529,
+        "generated": 415640,
+        "invalid": 3,
+        "rejected_edits": 2137,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 1,
+        "limit_stops": 0,
+        "call_seconds": 6726.87,
+        "estimated_latest_ready": 126,
+        "estimated_eligible": 143
+      },
+      "instruct/text/roles": {
+        "updates": 1529,
+        "generated": 302355,
+        "invalid": 9,
+        "rejected_edits": 0,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 9,
+        "limit_stops": 0,
+        "call_seconds": 3720.08,
+        "estimated_latest_ready": 127,
+        "estimated_eligible": 143
+      },
+      "qwen-thinking/audio/original": {
+        "updates": 1529,
+        "generated": 2810362,
+        "invalid": 92,
+        "rejected_edits": 166,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 92,
+        "limit_stops": 99,
+        "call_seconds": 32269.53,
+        "estimated_latest_ready": 48,
+        "estimated_eligible": 143
+      },
+      "qwen-thinking/audio/roles": {
+        "updates": 1529,
+        "generated": 4061197,
+        "invalid": 45,
+        "rejected_edits": 0,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 45,
+        "limit_stops": 44,
+        "call_seconds": 42691.87,
+        "estimated_latest_ready": 23,
+        "estimated_eligible": 143
+      },
+      "qwen-thinking/labelled/original": {
+        "updates": 1529,
+        "generated": 2832157,
+        "invalid": 96,
+        "rejected_edits": 162,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 96,
+        "limit_stops": 103,
+        "call_seconds": 32412.7,
+        "estimated_latest_ready": 48,
+        "estimated_eligible": 143
+      },
+      "qwen-thinking/labelled/roles": {
+        "updates": 1529,
+        "generated": 5224428,
+        "invalid": 95,
+        "rejected_edits": 0,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 95,
+        "limit_stops": 93,
+        "call_seconds": 50427.95,
+        "estimated_latest_ready": 17,
+        "estimated_eligible": 143
+      },
+      "minicpm/audio/original": {
+        "updates": 1529,
+        "generated": 53398,
+        "invalid": 0,
+        "rejected_edits": 5,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 0,
+        "limit_stops": 0,
+        "call_seconds": 837.01,
+        "estimated_latest_ready": 137,
+        "estimated_eligible": 143
+      },
+      "minicpm/audio/roles": {
+        "updates": 1529,
+        "generated": 584399,
+        "invalid": 381,
+        "rejected_edits": 0,
+        "over_four_role_entries": 263,
+        "empty_operation_lists": 381,
+        "limit_stops": 36,
+        "call_seconds": 4679.34,
+        "estimated_latest_ready": 112,
+        "estimated_eligible": 143
+      },
+      "minicpm/labelled/original": {
+        "updates": 1529,
+        "generated": 97981,
+        "invalid": 0,
+        "rejected_edits": 137,
+        "over_four_role_entries": 0,
+        "empty_operation_lists": 0,
+        "limit_stops": 0,
+        "call_seconds": 1206.86,
+        "estimated_latest_ready": 137,
+        "estimated_eligible": 143
+      },
+      "minicpm/labelled/roles": {
+        "updates": 1529,
+        "generated": 375803,
+        "invalid": 328,
+        "rejected_edits": 0,
+        "over_four_role_entries": 190,
+        "empty_operation_lists": 328,
+        "limit_stops": 14,
+        "call_seconds": 3194.87,
+        "estimated_latest_ready": 133,
+        "estimated_eligible": 143
+      }
+    },
+    "qwen_omni_labelled_editable_vs_reactive_by_corpus": {
+      "AMI": {
+        "questions": 100,
+        "gains": 7,
+        "losses": 8,
+        "timed_questions": 90,
+        "mean_extra_seconds": 3.9577616058005436,
+        "mean_extra_thinking_tokens": 771.48
+      },
+      "ConEC": {
+        "questions": 43,
+        "gains": 4,
+        "losses": 0,
+        "timed_questions": 42,
+        "mean_extra_seconds": 3.2616063253122514,
+        "mean_extra_thinking_tokens": 384.1860465116279
+      }
+    },
+    "score_coverage": {
+      "automatic": 1706,
+      "empty": 169,
+      "Codex blind source review": 692,
+      "Codex source review": 5,
+      "prior source review of exact answer": 2
+    },
+    "reviewed_text_disagreements": 23,
+    "reviewed_audio_disagreements": 88
+  },
   "audio_benchmark": {
     "all": {
       "moshi": {
@@ -101,6 +1103,7 @@
       }
     }
   },
+  "audio_benchmark_protocol": "Earlier native-streaming and direct-audio runs in Appendix A. The reviewed paired comparison is in reviewed_note_comparison.",
   "text_only_105": {
     "questions": 105,
     "outputs": 1260,

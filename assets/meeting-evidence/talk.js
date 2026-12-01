@@ -6,7 +6,7 @@ let presenting = false;
 function stopAudio() {
   document.querySelectorAll('audio').forEach(audio => audio.pause());
 }
-function showStage(index) {
+function showStage(index, hash, target) {
   stopAudio();
   current = index;
   const stage = stages[index];
@@ -15,9 +15,10 @@ function showStage(index) {
     (index + 1) + ' / ' + stages.length + ' · ' + stage.getAttribute('aria-label');
   document.querySelector('#prev').disabled = index === 0;
   document.querySelector('#next').disabled = index === stages.length - 1;
-  history.replaceState(null, '', '#' + stage.id);
+  history.replaceState(null, '', hash || '#' + stage.id);
   stage.focus({preventScroll: true});
-  window.scrollTo({top: 0, behavior: 'instant'});
+  if (target && target !== stage) target.scrollIntoView({behavior:'instant'});
+  else window.scrollTo({top: 0, behavior: 'instant'});
 }
 function exitPresentation() {
   presenting = false;
@@ -34,14 +35,23 @@ document.querySelector('#start').addEventListener('click', () => {
   toolbar.hidden = false;
   showStage(0);
 });
-document.querySelector('.agenda')?.addEventListener('click', event => {
+function revealAnchor(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (!target) return false;
+  for (let node=target; node; node=node.parentElement) {
+    if (node.tagName==='DETAILS') node.open=true;
+  }
+  if (presenting) {
+    const index = stages.indexOf(target.closest('.stage'));
+    if (index<0) return false;
+    showStage(index, hash, target);
+  }
+  return true;
+}
+document.querySelector('#main').addEventListener('click', event => {
   const link = event.target.closest('a[href^="#"]');
   if (!presenting || !link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-  const target = stages.findIndex(stage => '#' + stage.id === link.hash);
-  if (target >= 0) {
-    event.preventDefault();
-    showStage(target);
-  }
+  if (revealAnchor(link.hash)) event.preventDefault();
 });
 document.querySelector('#prev').onclick = () => showStage(Math.max(0, current - 1));
 document.querySelector('#next').onclick = () => showStage(Math.min(stages.length - 1, current + 1));
@@ -56,12 +66,8 @@ document.addEventListener('keydown', event => {
     showStage(Math.max(0, Math.min(stages.length - 1, current + delta)));
   }
 });
-window.addEventListener('hashchange', () => {
-  if (!presenting) return;
-  const target = stages.findIndex(stage => '#' + stage.id === location.hash);
-  if (target >= 0) showStage(target);
-  else exitPresentation();
-});
+window.addEventListener('hashchange', () => revealAnchor(location.hash));
+if (location.hash) revealAnchor(location.hash);
 document.addEventListener('play', event => {
   document.querySelectorAll('audio').forEach(audio => { if (audio !== event.target) audio.pause(); });
 }, true);
