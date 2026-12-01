@@ -4246,55 +4246,55 @@
       ],
       "requester": "C",
       "question": "Assistant, were we definitely leaving teletext out, or had that changed?",
-      "reference_answer": "A initially said to leave teletext out, then reopened including it if it did not increase cost and noted its value for subtitles. Exclusion was no longer unconditional.",
+      "reference_answer": "A first proposed dropping teletext and later raised its cost. After asking for objections, A said the team would keep teletext and cited its usefulness for subtitles.",
       "evidence": [
         {
           "speaker": "A",
-          "text": "Uh another point is we have to skip the teletext, because in the world of uh upcoming internet uh we think teletext is going to be",
           "start": 1080.96,
-          "end": 1093.23
+          "end": 1089.85,
+          "text": "Uh another point is we have to skip the teletext, because in the world of uh upcoming internet"
         },
         {
           "speaker": "A",
-          "text": "And uh it's a function we don't need in our remote control.",
-          "start": 1096.01,
-          "end": 1100.69
+          "start": 1089.85,
+          "end": 1096.01,
+          "text": "uh we think teletext is going to be uh a thing of the past."
         },
         {
           "speaker": "A",
-          "text": "No we we haven't voted yet, so Uh I think teletext can be uh",
-          "start": 1433.23,
-          "end": 1440.55
-        },
-        {
-          "speaker": "A",
-          "text": "But only if uh if it won't higher the the cost, because I don't know if it will be a lot more money to implement teletext as well, but I don't think it will be a problem.",
           "start": 1445.87,
-          "end": 1457.05
+          "end": 1449.92,
+          "text": "But only if uh if it won't higher the the"
         },
         {
           "speaker": "A",
-          "text": "I think that's a good idea as well, especially for the subtitles.",
+          "start": 1449.92,
+          "end": 1457.05,
+          "text": "cost, because I don't know if it will be a lot more money to implement teletext as well, but I don't think it will be a problem."
+        },
+        {
+          "speaker": "A",
+          "start": 1470.57,
+          "end": 1473.74,
+          "text": "Is anybody um really against teletext?"
+        },
+        {
+          "speaker": "C",
+          "start": 1474.4,
+          "end": 1474.64,
+          "text": "No."
+        },
+        {
+          "speaker": "A",
+          "start": 1475.59,
+          "end": 1479.56,
+          "text": "Just that, that we just keep the teletext."
+        },
+        {
+          "speaker": "A",
           "start": 1481.67,
-          "end": 1484.77
-        },
-        {
-          "speaker": "A",
-          "text": "another point of advantage in our remote control, if we uh make a k a button ex for example for big subtitles, which is instantly on the remote control",
-          "start": 1493.46,
-          "end": 1505.87
-        },
-        {
-          "speaker": "A",
-          "text": "For elderly people they can think, oh I wanna have subtitles, and they push the button and they get the big subtitles.",
-          "start": 1505.87,
-          "end": 1511.73
-        },
-        {
-          "speaker": "A",
-          "text": "Um so I think teletext can v can be very useful in our advantage.",
-          "start": 1514.02,
-          "end": 1520.64
+          "end": 1484.77,
+          "text": "I think that's a good idea as well, especially for the subtitles."
         }
       ],
       "request_wav": "requests/5522d6029c7d1dbb.wav",
