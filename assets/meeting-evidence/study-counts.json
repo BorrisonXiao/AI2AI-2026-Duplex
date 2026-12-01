@@ -101,45 +101,6 @@
       }
     }
   },
-  "paired_topic_notes": {
-    "n": 139,
-    "direct": 111,
-    "topic": 111,
-    "received_notes": 45,
-    "gains": 6,
-    "losses": 6,
-    "reused": 94,
-    "without_note_run": [
-      "exchange:ES2007b-1",
-      "exchange:ES2013a-2",
-      "exchange:4382825-2",
-      "exchange:4383161-2"
-    ],
-    "earlier_generated_tokens": 86686,
-    "thinking": [
-      440.66187050359713,
-      446.38129496402877
-    ],
-    "timed": 137,
-    "first_text_seconds": [
-      5.646162942121567,
-      5.7207320325270326
-    ],
-    "examples": {
-      "expansion:EN-times": {
-        "question": "Assistant, how do I get the segment start and end times again?",
-        "reference": "B suggested reading the start-time and end-time attributes from the NOM element, using what B thought was called the get-attribute method; the method name was tentative.",
-        "direct": "The speaker states that he will delete his current work and copy from the other person's version, which contains the correct implementation for accessing the segment start and end times.",
-        "notes": "To get the segment start and end times, you can call the `getAttribute` method with the arguments \"start time\" and \"end time\", which will return a double value."
-      },
-      "pilot:P-EN-segmentation": {
-        "question": "Assistant, how far had we got with topic segmentation?",
-        "reference": "B said LCseg and TextTiling topic segmentation was basically done but still needed tuning.",
-        "direct": "The speaker states that the topic segmentation work is \"basically done\" but still needs to be \"tuned,\" and the conversation shifts to discussing responsibilities for other tasks rather than finalizing the segmentation details.",
-        "notes": "The speaker states they have only six days left to complete the topic segmentation."
-      }
-    }
-  },
   "text_only_105": {
     "questions": 105,
     "outputs": 1260,
