@@ -1,0 +1,27 @@
+.opening-findings{max-width:950px;margin:0 0 20px;padding-left:22px}
+.opening-findings li{margin:0 0 10px;font-size:1.05rem}
+.flow-node .note{display:block;margin-top:7px;font-size:.8rem;font-weight:400;color:var(--muted);line-height:1.5}
+.flow-figure .flow-node{min-width:150px;align-self:stretch}
+.flow-figure.numbered .flow{counter-reset:step}
+.flow-figure.numbered .flow-node::before{counter-increment:step;content:counter(step);display:block;width:1.5rem;height:1.5rem;margin:0 auto 7px;border-radius:50%;background:var(--accent);color:var(--bg);font-size:.75rem;font-weight:700;line-height:1.5rem}
+.settings-key{max-width:950px}
+.settings-key ul{margin:8px 0 0}
+.question-demo{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:26px;margin:26px 0;box-shadow:var(--shadow)}
+.demo-source{margin:0 0 8px;font-size:.82rem;font-weight:700;letter-spacing:.02em;color:var(--accent)}
+.question-demo>h3{font-size:1.2rem;line-height:1.5;margin-bottom:10px}
+.question-demo>p{max-width:950px}
+.setting-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:22px 0 8px}
+.setting-grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}
+.setting-card{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:20px;min-width:0}
+.setting-card h4{margin:0 0 4px;font-size:1.02rem;line-height:1.4}
+.setting-card>.meta{margin:0 0 8px}
+.status{display:inline-block;margin:6px 0 0;padding:2px 9px;font-size:.76rem;font-weight:700;border:1px solid var(--border);border-radius:5px;color:var(--muted)}
+.status.is-complete{color:var(--accent);border-color:var(--accent)}
+.reply{margin:10px 0 12px;padding:14px 16px;border-left:3px solid var(--border);background:var(--surface-2);font-size:1rem;line-height:1.6;overflow-wrap:anywhere}
+.reply.is-complete{border-left-color:var(--accent)}
+.transcript{max-height:280px;overflow:auto;border-left:3px solid var(--border);padding:2px 0 2px 12px;font-size:.86rem;line-height:1.6}
+.transcript p{margin:0 0 8px;max-width:none}
+.demo-note{margin:14px 0 0;max-width:950px;font-size:.92rem;color:var(--muted)}
+.scope-note{font-size:.9rem;color:var(--muted);max-width:950px}
+@media(max-width:1000px){.setting-grid.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.setting-grid,.setting-grid.six{grid-template-columns:1fr}.question-demo{padding:18px}.setting-card{padding:16px}}

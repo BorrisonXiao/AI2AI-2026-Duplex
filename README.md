@@ -9,3 +9,5 @@ The site is static HTML, CSS and JavaScript. Serve this directory with `python -
 [Amortized thinking presentation](amortized-thinking.html): text and audio settings, original meeting audio, executed prompts, function-call notes, native answers and quantitative results.
 
 [November 29 biweekly presentation — Who asked, and who should act?](meeting-evidence.html). Includes speaker-labelled listening examples, ownership and replay results.
+
+[Brief overview](brief-overview.html): the question-generation diagram, a spoken math example and DuplexOmni replies under different settings.
