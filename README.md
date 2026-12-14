@@ -11,3 +11,5 @@ The site is static HTML, CSS and JavaScript. Serve this directory with `python -
 [November 29 biweekly presentation — Who asked, and who should act?](meeting-evidence.html). Includes speaker-labelled listening examples, ownership and replay results.
 
 [Brief overview](brief-overview.html): the question-generation diagram, a spoken math example and DuplexOmni replies under different settings.
+
+[December 15 weekly report — When should the assistant think, and what should it say meanwhile?](weekly-2026-12-15.html): what the thinker should hear when a meeting question arrives, and training the listening model to call it, wait and talk while it works.
